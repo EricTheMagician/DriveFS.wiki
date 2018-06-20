@@ -1,7 +1,16 @@
 Please be advised that this only works on linux.
 It is currently not available for Windows.
 
-To compile, this requires libmongoc, boost >= 1.66, cmake >= 3.0, gcc/g++, libfuse2 or libfuse3.
+To compile, this requires 
+* libmongoc >= 1.9.2
+* boost >= 1.66
+* cmake >= 3.0
+* gcc/g++, make
+* libfuse2 or libfuse3
+
+To run, this requires:
+* mongodb
+
 Other dependencies should be automatically be downloaded. If not, this list will be updated.
 
 1. Get the code:

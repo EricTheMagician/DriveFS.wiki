@@ -7,6 +7,7 @@ To compile, this requires
 * cmake >= 3.0
 * gcc/g++, make
 * libfuse2 or libfuse3
+* jemalloc
 
 To run, this requires:
 * mongodb

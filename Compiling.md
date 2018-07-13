@@ -9,6 +9,9 @@ To compile, this requires
 * libfuse2 or libfuse3
 * jemalloc
 
+Ubuntu Specific packages:
+* libmongoc-dev 
+
 To run, this requires:
 * mongodb
 

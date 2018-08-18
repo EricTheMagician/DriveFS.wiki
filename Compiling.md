@@ -29,7 +29,7 @@ git submodule update
 cd DriveFS
 mkdir build
 cd build
-cmake .. # -DUSE_FUSE3=1 #define USE_FUSE3 if you want to link with libfuse3
+cmake .. # -DUSE_FUSE3=1 #define USE_FUSE3 if you want to link with libfuse3. Use libfuse3 if you have the option to install it. In the future, this will become the default.
 ```
 
 3. Compile the project

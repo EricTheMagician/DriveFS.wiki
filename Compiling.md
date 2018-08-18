@@ -20,6 +20,8 @@ Other dependencies should be automatically be downloaded. If not, this list will
 1. Get the code:
 ```
 git clone https://github.com/thejinx0r/DriveFS.git
+git submodule init
+git submodule update
 ```
 
 2. Configure the project with cmake

@@ -6,7 +6,7 @@ To compile, this requires
 * boost >= 1.66
 * cmake >= 3.0
 * gcc/g++, make
-* libfuse2 or libfuse3
+* libfuse2 or libfuse3 (libfuse3 is preferred)
 * jemalloc
 
 Ubuntu Specific packages:

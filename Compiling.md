@@ -20,13 +20,13 @@ Other dependencies should be automatically be downloaded. If not, this list will
 1. Get the code:
 ```
 git clone https://github.com/thejinx0r/DriveFS.git
+cd DriveFS
 git submodule init
 git submodule update
 ```
 
 2. Configure the project with cmake
 ```
-cd DriveFS
 mkdir build
 cd build
 cmake .. # -DUSE_FUSE3=1 #define USE_FUSE3 if you want to link with libfuse3. Use libfuse3 if you have the option to install it. In the future, this will become the default.
